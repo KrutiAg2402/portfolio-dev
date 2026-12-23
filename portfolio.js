@@ -330,7 +330,7 @@ const projects = [
   ],
   [
     'ML Framework', 'Machine learning · Regression',
-    'Built a configurable ML experimentation framework supporting KNN, XGBoost, SVR, Random Forest and Cubist. Automated batch runs, notebook execution, model evaluation, ranking, visualizations and fine-tuning recommendations using weighted metrics.',
+    'Built a configurable ML experimentation framework supporting KNN, XGBoost, SVR, Random Forest and Cubist. Automated batch runs, notebook execution, model evaluation, ranking and visualizations. Added an AI-assisted recommendation system that analyses model evaluation reports and weighted-metric results to suggest parameter adjustments for subsequent fine-tuning.',
     'Python · Streamlit · Jupyter', 'View on GitHub', 'https://github.com/KrutiAg2402/ML_Framework'
   ]
 ];
