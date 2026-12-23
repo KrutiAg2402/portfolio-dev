@@ -288,6 +288,22 @@ document.addEventListener('keydown', e => {
   tone(415)
 });
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
+
+const revealItems = all('[data-reveal]');
+if ('IntersectionObserver' in window && !motion.matches) {
+  const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, {threshold: 0.14, rootMargin: '0px 0px -35px 0px'});
+  revealItems.forEach(item => revealObserver.observe(item));
+} else {
+  revealItems.forEach(item => item.classList.add('is-visible'));
+}
+
 $('#home').onpointermove = e => {
   if (e.pointerType !== 'mouse' || motion.matches || innerWidth < 761) return;
   world.style.transform = `translate(${(e.clientX / innerWidth - .5) * -13}px,${
@@ -324,9 +340,9 @@ const projects = [
     'Unity · REST APIs · SCORM', 'Watch demo', 'https://youtu.be/KdYBtWqVkAo?si=XVgpxCGtCEXjDeNY'
   ],
   [
-    'Casual Games', 'Personal projects · Unity',
-    'I built a series of small games to practice scripting game mechanics in C#. The collection is playable on itch.io.',
-    'Unity · C#', 'Browse games', 'https://kruti-ag.itch.io/'
+    'Casual Games', 'Game development · Cocos · Construct · Unity',
+    'Created casual and browser-based games using Cocos, Construct and Unity, building gameplay mechanics, interactions and player-facing experiences across different game engines. Browse the published games and review the collection on Timepass.games.',
+    'Cocos · Construct · Unity · C#', 'Review games', 'https://timepass.games/'
   ],
   [
     'Hey!', 'Personal project · Android',
