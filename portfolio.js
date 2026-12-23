@@ -211,7 +211,7 @@ const destinations = {
 const stops = {
   experience: [
     'The workshop', 'Experience',
-    'At Imarticus Learning, I went from debugging Unity gameplay as an intern to building services for interactive training and coordinating sprints as a software developer.',
+    'My experience spans XR engineering at Sony India Software Centre, SDK and backend development at Simple Viral Games, and Unity plus web application development at Imarticus Learning.',
     'View both roles'
   ],
   education: [
@@ -221,7 +221,7 @@ const stops = {
   ],
   projects: [
     'The arcade', 'Projects',
-    'Start with a 2D mystery or step inside a 3D training environment. Explore the casual games, Android chat app and ML Framework for comparing regression models.',
+    'Explore Unity 2D/3D gameplay, Stratonboard’s interactive onboarding experience, and an automated machine-learning experimentation platform.',
     'View all projects'
   ]
 };
@@ -309,13 +309,13 @@ all('.card').forEach(c => {
 const projects = [
   [
     'Workplace Mysteries', 'Team project · Unity 2D',
-    'I worked on the player controller, interactive interfaces and puzzle mechanics for a scenario-based game. I also used Cinemachine and animation to frame the action.',
+    'Built a 2D puzzle game featuring player controls, trigger-based events and physics interactions. Integrated backend APIs to retrieve dynamic puzzle content and structured gameplay logic using OOP principles.',
     'Unity · Cinemachine · Animation', 'Watch gameplay',
     'https://www.youtube.com/watch?v=bOhvuvmeq8M'
   ],
   [
     'StratonBoard', 'Team project · Unity 3D',
-    'I added forms and interaction points in 3D spaces, updated the interface using REST responses and worked on asset bundles. I also helped make the game compatible with learning platforms through SCORM.',
+    'Developed a 3D interactive onboarding experience with gameplay mechanics, dynamic UI and reusable Unity components. Integrated REST APIs and JSON-based data exchange, and implemented animation controllers, camera systems, lighting and object interaction in C#.',
     'Unity · REST APIs · SCORM', 'Watch demo', 'https://youtu.be/KdYBtWqVkAo?si=XVgpxCGtCEXjDeNY'
   ],
   [
@@ -330,7 +330,7 @@ const projects = [
   ],
   [
     'ML Framework', 'Machine learning · Regression',
-    'A Streamlit app for running batches of regression experiments with KNN, XGBoost, SVR, Random Forest and Cubist. Compare model configurations using R², MSE and RMSE, then export the analysis as a PDF.',
+    'Built a configurable ML experimentation framework supporting KNN, XGBoost, SVR, Random Forest and Cubist. Automated batch runs, notebook execution, model evaluation, ranking, visualizations and fine-tuning recommendations using weighted metrics.',
     'Python · Streamlit · Jupyter', 'View on GitHub', 'https://github.com/KrutiAg2402/ML_Framework'
   ]
 ];
@@ -352,7 +352,7 @@ function openPanel(id) {
   if (id === 'resume') {
     render(
         'Kruti Y Agarwal', 'Quick résumé',
-        `<p>Game &amp; software developer · Unity, C#, .NET and REST APIs</p><div class="profileList"><div><h3>Imarticus Learning · Bengaluru</h3><p>Software Developer · Aug 2022 – Jan 2024<br>Software Developer Intern · Jun – Jul 2022</p></div><div><h3>Selected work</h3><p>Player controls and 2D puzzles for Workplace Mysteries. API-driven interfaces for StratonBoard. Batch regression experiments and model comparisons in ML Framework.</p></div><div><h3>Amity University · Noida</h3><p>B.Tech, Information Technology · 2018–2022<br>8.6 CGPA · Silver medal · Three years of merit scholarships</p></div></div><div class="action">${
+        `<p>Game &amp; Software Engineer · 4+ years · Unity, C#, OpenXR, Node.js, PHP and REST APIs</p><div class="profileList"><div><h3>Sony India Software Centre · Bengaluru</h3><p>Software Engineer 2 · Apr 2025 – Jun 2026<br>Unity XR, OpenXR, multi-device integration, onboarding and runtime optimization.</p></div><div><h3>Simple Viral Games · Bengaluru</h3><p>Software Developer · Mar 2024 – Mar 2025<br>JavaScript SDKs used across 100+ applications, Node.js, MongoDB and REST services.</p></div><div><h3>Imarticus Learning · Bengaluru</h3><p>Software Developer Engineer · Jun 2022 – Jan 2024<br>Unity, C#, PHP, JavaScript, REST APIs, SCORM and AssetBundles.</p></div><div><h3>Education · Amity University, Noida</h3><p>B.Tech, Information Technology · 2018–2022<br>Silver Medalist · Ranked 2nd in department · Merit Scholarship for 3 years.</p></div></div><div class="action">${
             launch(
                 './Resume-Kruti%20Agarwal.pdf',
                 'Open résumé PDF')}<button type="button" class="btn small" id="contactNow">Contact Kruti</button></div>`);
