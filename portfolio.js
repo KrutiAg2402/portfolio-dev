@@ -341,7 +341,7 @@ const projects = [
   ],
   [
     'Casual Games', 'Game development · Cocos · Construct · Unity',
-    'Created casual and browser-based games using Cocos, Construct and Unity, building gameplay mechanics, interactions and player-facing experiences across different game engines. Browse the published games and review the collection on Timepass.games.',
+    'Created casual and browser-based games using Cocos, Construct and Unity, building gameplay mechanics, interactions and player-facing experiences across different game engines.',
     'Cocos · Construct · Unity · C#', 'Review games', 'https://timepass.games/'
   ],
   [
