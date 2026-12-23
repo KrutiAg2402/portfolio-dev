@@ -362,7 +362,7 @@ function openPanel(id) {
   if (id === 'contact') {
     render(
         'Get in touch', 'Contact Kruti',
-        `<p>For game development, software engineering or collaboration inquiries:</p><a href="mailto:agarwalkruti02@gmail.com">agarwalkruti02@gmail.com ↗</a><div class="links"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/kruti-y-agarwal-5427ba169/">LinkedIn ↗</a><a target="_blank" rel="noopener noreferrer" href="https://github.com/KrutiAg2402">GitHub ↗</a></div>`);
+        `<p>For game development, software engineering or collaboration inquiries:</p><a href="mailto:agarwalkruti02@gmail.com">agarwalkruti02@gmail.com ↗</a><p><a href="tel:+917668043680">+91 7668043680 ↗</a></p><div class="links"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/kruti-y-agarwal-5427ba169/">LinkedIn ↗</a><a target="_blank" rel="noopener noreferrer" href="https://github.com/KrutiAg2402">GitHub ↗</a></div>`);
     return
   }
   if (id === 'resume') {
