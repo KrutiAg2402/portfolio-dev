@@ -308,6 +308,11 @@ all('.card').forEach(c => {
 });
 const projects = [
   [
+    'ML Framework', 'Machine learning · Regression',
+    'Built a configurable ML experimentation framework supporting KNN, XGBoost, SVR, Random Forest and Cubist. Automated batch runs, notebook execution, model evaluation, ranking and visualizations. Added an AI-assisted recommendation system that analyses model evaluation reports and weighted-metric results to suggest parameter adjustments for subsequent fine-tuning.',
+    'Python · Streamlit · Jupyter', 'View on GitHub', 'https://github.com/KrutiAg2402/ML_Framework'
+  ],
+  [
     'Workplace Mysteries', 'Team project · Unity 2D',
     'Built a 2D puzzle game featuring player controls, trigger-based events and physics interactions. Integrated backend APIs to retrieve dynamic puzzle content and structured gameplay logic using OOP principles.',
     'Unity · Cinemachine · Animation', 'Watch gameplay',
@@ -327,11 +332,6 @@ const projects = [
     'Hey!', 'Personal project · Android',
     'I built a real-time Android chat application with user authentication, group messaging, media sharing and reactions. The source is available on GitHub.',
     'Java · XML · Glide · Firebase', 'View repository', 'https://github.com/KrutiAg2402/hey'
-  ],
-  [
-    'ML Framework', 'Machine learning · Regression',
-    'Built a configurable ML experimentation framework supporting KNN, XGBoost, SVR, Random Forest and Cubist. Automated batch runs, notebook execution, model evaluation, ranking and visualizations. Added an AI-assisted recommendation system that analyses model evaluation reports and weighted-metric results to suggest parameter adjustments for subsequent fine-tuning.',
-    'Python · Streamlit · Jupyter', 'View on GitHub', 'https://github.com/KrutiAg2402/ML_Framework'
   ]
 ];
 const launch = (url, title) => `<a class="btn small primary" href="${
