@@ -3004,6 +3004,7 @@ footer .wrap {
   vertical-align:middle;
 }
 .career-date { display:inline-flex; }
+.career-item li strong,.career-item > p strong { color:var(--mint); font-weight:750; text-shadow:0 0 12px #63f5c11c; }
 .inline-review { color:var(--mint); font-weight:650; text-decoration:underline; text-underline-offset:3px; }
 @media(max-width:760px) {
   .career-timeline { display:grid; grid-template-columns:minmax(0,1fr); gap:20px; padding-left:27px; margin-top:24px; }
