@@ -1,502 +1,234 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Complete Responsive Personal Portfolio Website HTML CSS Javascript | Codehal</title>
-
-    <link rel="stylesheet" href="css/style.css">
-
-    <!-- box icons -->
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skybound Flight · Kruti Y Agarwal · Game &amp; Software Developer</title>
+<meta name="description" content="Kruti Y Agarwal is a Game and Software Engineer with 4+ years of experience in Unity, XR, OpenXR, C#, backend services and web application development.">
+<link rel="icon" type="image/png" href="./favicon.png">
+<meta name="theme-color" content="#090f20">
+<link rel="stylesheet" href="./styles.css">
 </head>
+<body class="antialiased">
+<a class="skip" href="#projects">Skip to projects</a>
+<header>
+<div class="wrap flexline"><a href="#home" class="brand"><canvas data-sprite="pad" class="pixel" aria-hidden="true"></canvas><span>Kruti<span>.dev</span></span></a>
+<nav id="navigation" aria-label="Main"><a href="#home" aria-current="location">Map</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a>
+</nav>
+<div class="headActions">
+<button type="button" id="audio" aria-label="Sound effects" class="square" aria-pressed="false" title="Sound effects off"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24" width="24"><path d="M19.8,22.6l-3.02-3.03q-0.63,0.4-1.33,0.69T14,20.73V18.68q0.35-0.13 0.69-0.25q0.34-0.13 0.64-0.3L12,14.8V20L7,15H3V9H6.2L1.4,4.2L2.8,2.8L21.2,21.2l-1.4,1.4Zm-0.2-5.8l-1.45-1.45q0.42-0.78 0.64-1.63T19,11.98q0-2.35-1.38-4.2Q16.25,5.93 14,5.27V3.22q3.1,0.7 5.05,3.14T21,11.98q0,1.32-0.36,2.55T19.6,16.8Zm-3.35-3.35L14,11.2V7.95Q15.18,8.5 15.84,9.6T16.5,12q0,0.38-0.06,0.74t-0.19,0.71ZM12,9.2L9.4,6.6L12,4V9.2Zm-2,5.95V12.8L8.2,11H5v2H7.85L10,15.15ZM9.1,11.9Z"/></svg></button>
+<button type="button" class="btn small" data-open="contact" aria-haspopup="dialog">Let's talk <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24" width="24"><path d="M6.4,18L5,16.6L14.6,7H6V5H18V17H16V8.4L6.4,18Z"/></svg></button>
+<button type="button" id="menu" class="square" aria-expanded="false" aria-label="Navigation" aria-controls="navigation"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24" width="24"><path d="M3,18V16H21v2H3Zm0-5V11H21v2H3ZM3,8V6H21V8H3Z"/></svg></button></div></div>
+</header>
+<main>
+<section class="hero" id="home" aria-labelledby="name">
+<div class="wrap">
+<div class="intro">
+<div class="tagline">
+<div class="hearts" aria-hidden="true"><canvas class="pixel" data-sprite="heart"></canvas><canvas class="pixel" data-sprite="heart"></canvas><canvas class="pixel" data-sprite="heart"></canvas></div><span class="mono">Player 01</span></div>
+<h1 id="name"><span>Kruti Y Agarwal</span><canvas aria-hidden="true" class="pixel" id="wordmark" hidden></canvas></h1>
+<p class="role">Game &amp; Software Developer<span class="cursor" aria-hidden="true"></span></p>
+<p class="bio">Game and software developer with 4+ years of experience across Unity, XR and backend development. I enjoy building interactive applications, solving engineering challenges and connecting front-end experiences with reliable backend systems.</p>
+<div class="action">
+<button type="button" data-takeoff class="btn primary takeoff" aria-haspopup="dialog"><canvas data-sprite="ship" class="pixel" aria-hidden="true"></canvas>Fly in 3D</button>
+<button class="btn" type="button" data-open="resume" aria-haspopup="dialog"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24" width="24"><path d="M8,18h8V16H8v2Zm0-4h8V12H8v2ZM6,22q-0.82,0-1.41-0.59T4,20V4Q4,3.17 4.59,2.59T6,2h8l6,6V20q0,0.82-0.59,1.41T18,22H6ZM13,9V4H6V20H18V9H13ZM6,4V9V4V9V20V4Z"/></svg> Quick résumé</button></div>
+<div class="explore"><a href="#projects">Projects ↓</a><span class="divider"></span><b id="progress" role="status">0 / 3 islands</b><span class="divider"></span>
+<button type="button" aria-haspopup="dialog" data-open="tour" id="guide">Map guide</button></div>
+</div></div>
+<div class="mapBox">
+<div class="world" role="group" aria-label="Island map. Select a place, or use arrow keys to fly between islands and Enter to visit.">
+<div class="mapship" aria-hidden="true"><canvas class="pixel" data-sprite="ship"></canvas></div>
+<button class="pin" type="button" data-pin="experience" aria-haspopup="dialog" style="--x:74%;--y:49%;--marker:#65f6c9">Experience</button>
+<button class="pin" type="button" data-pin="education" aria-haspopup="dialog" style="--x:58.5%;--y:82%;--marker:#ffce6d">Education</button>
+<button class="pin" type="button" data-pin="projects" aria-haspopup="dialog" style="--x:89%;--y:74%;--marker:#ff969b">Projects</button>
+</div></div>
+</section>
+<section class="wrap section" id="projects" aria-labelledby="projectTitle">
+<div class="row projectHead">
+<div class="sectionTitle"><canvas class="pixel" data-sprite="cup" aria-hidden="true"></canvas>
+<h2 id="projectTitle">Selected projects</h2></div>
+<div class="filter" role="group" aria-label="Filter projects">
+<button type="button" aria-pressed="true" data-filter="all">All</button>
+<button type="button" aria-pressed="false" data-filter="unity">Unity</button>
+<button type="button" aria-pressed="false" data-filter="backend">Backend</button>
+<button type="button" aria-pressed="false" data-filter="android">Android</button>
+<button type="button" aria-pressed="false" data-filter="ml">ML</button>
+<button type="button" aria-pressed="false" data-filter="ai">AI</button></div></div>
+<div class="projects">
+<article class="card ml-project" data-type="ml ai">
+<div class="picture"><img src="assets/images/ml-framework.webp" alt="Pixel-art workstation showing a scatter plot and regression curves."></div>
+<div class="info">
+<div class="mono">AI · Machine Learning · Python · Streamlit</div>
+<h3>
+<button type="button" data-open="0" aria-haspopup="dialog">ML Framework <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24" width="24"><path d="M6.4,18L5,16.6L14.6,7H6V5H18V17H16V8.4L6.4,18Z"/></svg></button></h3>
+<p>Run and compare five ML algorithms, review evaluation reports and use AI-assisted parameter fine-tuning recommendations.</p></div>
+</article>
+<article class="card" data-type="unity">
+<div class="picture"><img src="assets/images/workplace-mysteries.webp" alt="Illustration of a detective’s desk on a rainy evening."></div>
+<div class="info">
+<div class="mono">Unity · 2D gameplay</div>
+<h3>
+<button type="button" data-open="1" aria-haspopup="dialog">Workplace Mysteries <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24" width="24"><path d="M6.4,18L5,16.6L14.6,7H6V5H18V17H16V8.4L6.4,18Z"/></svg></button></h3>
+<p>A 2D puzzle experience built with player controls, trigger-based events, physics interactions and API-driven game content.</p></div>
+</article>
+<article class="card" data-type="unity backend">
+<div class="picture"><img src="assets/images/stratonboard.webp" alt="Illustration of an interactive virtual conference room."></div>
+<div class="info">
+<div class="mono">Unity · REST APIs</div>
+<h3>
+<button type="button" data-open="2" aria-haspopup="dialog">StratonBoard <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24" width="24"><path d="M6.4,18L5,16.6L14.6,7H6V5H18V17H16V8.4L6.4,18Z"/></svg></button></h3>
+<p>A 3D interactive onboarding experience with gameplay mechanics, animation controllers, camera systems, dynamic UI and REST-backed content.</p></div>
+</article>
+<article class="card" data-type="unity">
+<div class="picture"><img src="assets/images/casual-games.webp" alt="Illustration of a gold handheld console."></div>
+<div class="info">
+<div class="mono">Unity · C#</div>
+<h3>
+<button type="button" data-open="3" aria-haspopup="dialog">Casual Games <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24" width="24"><path d="M6.4,18L5,16.6L14.6,7H6V5H18V17H16V8.4L6.4,18Z"/></svg></button></h3>
+<p>Created casual and browser-based games using Cocos, Construct and Unity, working across gameplay mechanics, interactions and player-facing polish.</p></div>
+</article>
+<article class="card" data-type="android backend">
+<div class="picture"><img src="assets/images/hey-chat.webp" alt="Illustration of two friendly chat bubbles."></div>
+<div class="info">
+<div class="mono">Android · Firebase</div>
+<h3>
+<button type="button" data-open="4" aria-haspopup="dialog">Hey! <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24" width="24"><path d="M6.4,18L5,16.6L14.6,7H6V5H18V17H16V8.4L6.4,18Z"/></svg></button></h3>
+<p>An Android chat app with group conversations, media sharing and message reactions.</p></div>
+</article>
 
-<body>
-
-    <!-- header design -->
-
-    <header class="header">
-        <a href="#" class="logo">Kruti.</a>
-
-        <div class="bx bx-menu" id="menu-icon"></div>
-
-        <nav class="navbar">
-            <a href="#home" class="active">Home</a>
-            <a href="#about">About</a>
-            <a href="#education" >Education</a>
-            <a href="#projects" >Project</a>
-            <a href="#skills">Skills</a>
-            <!-- <a href="#contact">Contact</a> -->
-
-            <span class="active-nav"></span>
-        </nav>
-    </header>
-
-
-
-    <!-- home section design -->
-
-    <section class="home" id="home">
-        <div class="home-content">
-            <h1>Hi, I'm <span>Kruti Y Agarwal</span></h1>
-            <div class="text-animate">
-                <h3 id="typing-text">Software Developer</h3>
-            </div>
-            <p>An ambitious Software Development Engineer with a passion for creating innovative and scalable solutions. Proficient in C# .NET, Restful
-                API, and Micro-services development. I am committed to providing excellence in quality and service. I am currently pursuing an engaging
-                software development position that allows me to apply my problem-solving mindset, collaborate efficiently within dynamic teams, and
-                contribute significantly to innovative projects.
-            </p>
-            <div class="btn-box">
-                <a id="downloadButton" href="#" class="btn">Hire Me</a>
-                <a href="#footer" class="btn">Let's Talk</a>
-            </div>
-        </div>
-
-        <div class="home-sci">
-            <!-- <a href="#"><i class='bx bxl-facebook'></i></a> -->
-            <a href="https://github.com/KrutiAg2402"><i class='fa fa-github'></i></a>
-            <a href="https://www.linkedin.com/in/kruti-y-agarwal-5427ba169/"><i class='bx bxl-linkedin'></i></a>
-            <a href="https://www.instagram.com/agarwal.kruti/"><i class="fa fa-instagram"></i></a>
-            <a href="https://kruti-ag.itch.io/"><i class='bx bx-game'></i></a>
-        </div>
-        <div class="home-imgHover"></div>
-    </section>
-
-
-
-
-    <!-- about section design -->
-    <!-- <section class="about" id="about">
-        <h2 class="heading">About <span>Me</span></h2>
-
-      
-
-        <div class="about-content">
-            <div class="about-img" id="about-img">
-                <img src="images/image.jpg" alt="">
-                <span class="circle-spin"></span>
-            </div>
-            <h3> Developer </h3>
-            <p> 🌟 Experienced Software Developer | Dedicated to top-notch quality in coding, troubleshooting, and testing.<br>
-
-                🚀 Software Developer at Imarticus Learning Pvt. Ltd. | Contributes insights for project enhancement, engages with clients, and crafts products in C#, JavaScript, Java and PHP.<br>
-                
-                💡 Expert in C#, JavaScript, RESTful APIs, SQL, Data Strucutes and Algorithms and PHP | Actively supports peers, prioritizes continuous learning, Sharpening Problem solving Abilites and stays updated with industry trends.
-                
-                🎓 B.Tech in Information Technology (CGPA: 8.6) | Silver Medal for Academic Excellence | Three-time merit-based scholarship recipient.
-                
-                🌐 VP of CSI Amity Student Chapter | Organized Code Hunt, Techashi's War, and Programmator | Coordinated events like ONLINE LAKSHAYA 2020.
-                
-                💬 Strong communication, leadership, and teamwork skills | Driven to deliver exceptional results |  Let's connect and elevate software engineering together! 🚀 #SoftwareEngineer #CodingEnthusiast #InnovationLeader #TeamCollaboration</p>
-
-            <div class="btn-box btns">
-                <a href="#" class="btn">Read More </a>
-            </div>
-        </div>
-    </section> -->
-
-    <section class="about" id="about">
-        <h2 class="heading">About <span>Me</span></h2>
-    
-        <div class="about-content">
-            <div class="about-info">
-                <div class="about-img" id="about-img">
-                   
-                    <img src="images/image.jpg" alt="">
-                    <span class="circle-spin"></span> </span>
-                </div>
-                <!-- <h3> Developer </h3> -->
-            </div>
-            <ul class="about-details">
-                <li>🌟 Experienced Software Developer | Dedicated to top-notch quality in coding, troubleshooting, and testing.</li>
-                <li>🚀 Software Developer at Imarticus Learning Pvt. Ltd. | Contributes insights for project enhancement, engages with clients, and crafts products in C#, JavaScript, Java, and PHP.</li>
-                <li>💡 Expert in C#, JavaScript, RESTful APIs, SQL, Data Structures and Algorithms, and PHP | Actively supports peers, prioritizes continuous learning, Sharpening Problem-solving Abilities and stays updated with industry trends.</li>
-                <li>🎓 B.Tech in Information Technology (CGPA: 8.6) | Silver Medal for Academic Excellence | Three-time merit-based scholarship recipient.</li>
-                <li>🌐 VP of CSI Amity Student Chapter | Organized Code Hunt, Techashi's War, and Programmator | Coordinated events like ONLINE LAKSHAYA 2020.</li>
-                <li>💬 Strong communication, leadership, and teamwork skills | Driven to deliver exceptional results | Let's connect and elevate software engineering together! 🚀 #SoftwareEngineer #CodingEnthusiast #InnovationLeader #TeamCollaboration</li>
-            </ul>
-            <!-- <div class="btn-box btns">
-                <a href="#" class="btn">Read More</a>
-            </div> -->
-        </div>
-    </section>
-    
-
-    <!-- education section design -->
-
-    <section class="education" id="education">
-        <h2 class="heading">My <span>Journey</span></h2>
-        <div class="education-row">
-            <div class="education-column">
-                <h3 class="title">Education</h3>
-                <div class="education-box">
-                    <div class="education-content">
-                        <div class="content">
-                            <div class="year"><i class="fa fa-calendar-check-o"></i>2018-2022</div>
-                            <h3>BACHELOR’S IN TECHNOLOGY </h3>
-                            <h4><i>Amity University Noida</i></h4>
-                            <ul class="custom-bullet">
-                                <li>🌟 Academic Excellence: Achieved <span>8.6 CGPA with Silver Medal</span> for 2nd Rank All over Department.</li>
-                                <li>🌟 Scholarship Recipient: Awarded a Merit-Based Scholarship for 3 consecutive Academic years.</li>
-                                <li>🌟 Leadership Experience: Served as Vice President at the Computer Society of India Amity Student Chapter, organizing technical events and entrepreneurship innovation initiatives.</li>
-                            </ul>
-                        </div>
-                    </div>
-                    
-                    <div class="education-content">
-                        <div class="content">
-                            <div class="year"><i class="fa fa-calendar-check-o"></i>2016-2017</div>
-                            <h3>Class XII</h3> <h4><i>10+2 Senior Secondary Schools Girls
-                                AMU</i></h4>
-                                <ul class="custom-bullet">
-                                    <li>🌟Completed Class XII with Science Background</li>
-                                </ul>
-                        </div>
-                    </div>
-                    <!-- <div class="education-content">
-                        <div class="content">
-                            <div class="year"><i class="fa fa-calendar-check-o"></i>2017-2018</div>
-                            <h3>Master-Degree - University</h3>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus at cupiditate laborum
-                                quae facere
-                                debitis ipsam quasi, natus quibusdam officiis fugit repellat veniam totam asperiores
-                                doloremque nobis.</p>
-                        </div>
-                    </div> -->
-                </div>
-            </div>
-            <div class="education-column">
-                <h3 class="title">Experience</h3>
-                <div class="education-box">
-                    <div class="education-content">
-                        <div class="content">
-                            <div class="year"><i class="fa fa-calendar-check-o"></i>08/2022 - 01/2024</div>
-                            <h3>Software Developer</h3>
-                            <h4><i>Imarticus Learning Pvt Ltd, Banaglore,India</i></h4>
-                            <p>I actively contribute creative ideas and advanced technical solutions to projects. 
-                                With expertise in C#, Restful APIs, MySQL, JavaScript, Unity Engine, and PHP, I lead as Sprint Owner,
-                                 managing a 5-6 member team for effective project execution. Collaborati...ve problem-solving increased 
-                                 project efficiency by 60%. Notable achievements include spearheading a SCORM-compliant module for
-                                  interactive LMS games and developing a dynamic framework module independently. I play a crucial 
-                                  role in bug resolution, ensuring software quality and project success. My proactive and collaborative 
-                                  approach lays the foundation for effective project execution and successful outcomes.</p>
-                            
-                        </div>
-                    </div>
-                    <div class="education-content">
-                        <div class="content">
-                            <div class="year"><i class="fa fa-calendar-check-o"></i>06/2022 -07/2022</div>
-                            <h3>Software Developer Intern</h3>
-                            <h4><i>Imarticus Learning Pvt Ltd, Bangalore,India</i></h4>
-                            <p>✦ Acquired proficiency in Unity Engine utilising C# for game development and MySQL for
-                                effective database management.
-                                ✦ Performed debugging and troubleshooting duties in C# to improve functionality and optimize
-                                the performance of the game.
-                                ✦ Strengthened teamwork and communication skills through active participation in team-building
-                                activities.
-                                ✦ Assisted in preparing team communication materials for meetings, fostering effective
-                                collaboration.</p>
-                        </div>
-                    </div>
-                   
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-
-    <!-- skills section design -->
-    <section class="skills" id="skills">
-        <h2 class="heading">My<span>Skills</span></h2>
-        <div class="skills-row">
-          
-            <div class="skills-column">
-                <h3 class="title">Technologies/Framework</h3>
-                <div class="skills-box">
-                    <div class="skills-content">
-
-                        <div class="progress">
-                            <div class="language">
-                                <img src="images/net.png" alt="" height="50px" width="50px">
-                                <div class="bar-container">
-                                    <div class="bar-1"></div>
-                                  </div>
-                            </div>
-                            
-                            <div class="language">
-                                <img src="images/Unity-Logo.png" alt="" height="50px" width="50px">
-                                <div class="bar-container">
-                                    <div class="bar-2"></div>
-                                  </div>
-                               
-                            </div>
-                            
-                            <div class="language">
-                                <img src="images/android.png" alt="" height="50px" width="50px">
-                                <div class="bar-container">
-                                    <div class="bar-3"></div>
-                                  </div>
-                               
-                            </div>
-                            <div class="language">
-                                <img src="images/react.png" alt="" height="50px" width="50px">
-                                <div class="bar-container">
-                                    <div class="bar-8"></div>
-                                  </div>
-                               
-                            </div>
-                           
-                        </div>
-                        
-                    </div>
-                </div>
-            </div>
-
-            <div class="skills-column">
-                <h3 class="title">DataBases and Version Controll</h3>
-                <div class="skills-box">
-                    <div class="skills-content">
-
-                        <div class="progress">
-                            <div class="language">
-                                <img src="images/sql.png" alt="" height="50px" width="50px">
-                                <div class="bar-container">
-                                    <div class="bar-1"></div>
-                                  </div>
-                            </div>
-                            
-                            <div class="language">
-                                <img src="images/mongodb.png" alt="" height="50px" width="50px">
-                                <div class="bar-container">
-                                    <div class="bar-2"></div>
-                                  </div>
-                               
-                            </div>
-                            
-                            <div class="language">
-                                <img src="images/firebase.png" alt="" height="50px" width="50px">
-                                <div class="bar-container">
-                                    <div class="bar-3"></div>
-                                  </div>
-                               
-                            </div>
-                            <div class="language">
-                                <img src="images/git.png" alt="" height="50px" width="50px">
-                                <div class="bar-container">
-                                    <div class="bar-6"></div>
-                                  </div>
-                               
-                            </div>
-                            <div class="language">
-                                <img src="images/plastic.png" alt="" height="50px" width="50px">
-                                <div class="bar-container">
-                                    <div class="bar-7"></div>
-                                  </div>
-                               
-                            </div>
-                           
-                        </div>
-                        
-                    </div>
-                </div>
-            </div>
-            <div class="skills-column">
-                <h3 class="title">Programming Languages</h3>
-                <div class="skills-box">
-                    <div class="skills-content">
-
-                        <div class="progress">
-                            <div class="language">
-                                <img src="images/csharp.jpg" alt="" height="50px" width="50px">
-                                <div class="bar-container">
-                                    <div class="bar-1"></div>
-                                  </div>
-                            </div>
-                            
-                            <div class="language">
-                                <img src="images/java.jpg" alt="" height="50px" width="50px">
-                                <div class="bar-container">
-                                    <div class="bar-2"></div>
-                                  </div>
-                               
-                            </div>
-                            
-                            <div class="language">
-                                <img src="images/python.png" alt="" height="50px" width="50px">
-                                <div class="bar-container">
-                                    <div class="bar-3"></div>
-                                  </div>
-                               
-                            </div>
-                            <div class="language">
-                                <img src="images/javascript.png" alt="" height="50px" width="50px">
-                                <div class="bar-container">
-                                    <div class="bar-4"></div>
-                                  </div>
-                               
-                            </div>
-                            <div class="language">
-                                <img src="images/php.png" alt="" height="50px" width="50px">
-                                <div class="bar-container">
-                                    <div class="bar-5"></div>
-                                  </div>
-                               
-                            </div>
-                            <div class="language">
-                                <img src="images/html.png" alt="" height="50px" width="50px">
-                                <div class="bar-container">
-                                    <div class="bar-6"></div>
-                                  </div>
-                               
-                            </div>
-                            <div class="language">
-                                <img src="images/css.png" alt="" height="50px" width="50px">
-                                <div class="bar-container">
-                                    <div class="bar-7"></div>
-                                  </div>
-                               
-                            </div>
-                        </div>
-                        
-                    </div>
-                </div>
-            </div>
-
-
-
-        </div>
-    </section>
-
-
-    <!-- project Display Section-->
-    <section class="projects" id="projects">
-        <h2 class="heading">My <span>Projects</span></h2>
-
-        <div class="education-content">
-            <div class="content">
-                <div class="left">
-                <div class="idea"><i class="fa fa-lightbulb-o"></i></div>
-                <h3>Hey!! Chatting App</h3>
-                <h4><i>Self Project</i></h4>
-                <div>
-                <ul class="custom-bullet">
-                    <li>🌟 Developed a dynamic and engaging real-time chatting application for Android users,
-                        featuring advanced functionality such as media sharing, group chat, and message
-                        reactions like Instagram. Implemented user authentication for secure verification,
-                        resulting in a user-friendly and secure experience.</li>
-                    <li class="Links"><a href="https://github.com/KrutiAg2402/hey"><h3><span>LINK</span> <i class="fa fa-link"></i></h3></a></li>
-                </ul>
-                </div>
-                <div class="right">
-                   
-                </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="education-content">
-            <div class="content">
-                <div class="idea"><i class="fa fa-lightbulb-o"></i></div>
-                <h3>StratonBoard</h3>
-                <h4><i>Orginization Project</i></h4>
-                <ul class="custom-bullet">
-                    <li>🌟 Worked for maintainance and adding features in the framework.</li>
-                    <li>🌟 Added Functionality like ingame Forms and interaction points in 3D space.</li>
-                    <li>🌟 Manipulating UI based on RestApi responses.</li>
-                    <li>🌟 Worked on modules like ASSET bundles and 3d Environments.</li>
-                    <li>🌟 worked on module like SCORM to make game compatible to LMS.</li>
-                    <li class="Links"><a href="https://youtu.be/KdYBtWqVkAo?si=XVgpxCGtCEXjDeNY"><h3><span>LINK</span> <i class="fa fa-link"></i></h3></a></li>
-                </ul>
-            </div>
-        </div>
-
-        <div class="education-content">
-            <div class="content">
-                <div class="idea"><i class="fa fa-lightbulb-o"></i></div>
-                <h3>Workplace Mysteries</h3>
-                <h4><i>Orginization Project</i></h4>
-                <ul class="custom-bullet">
-                    <li>🌟 A 2-D interactive scenerio based game , contributed in multiple modules like interactive UI's player controller and 2-D puzzle games, along with
-                        usage of cinemachine camera and multiple animations.
-                    </li>
-                    <li class="Links"><a href="https://www.youtube.com/watch?v=bOhvuvmeq8M"><h3><span>LINK</span> <i class="fa fa-link"></i></h3></a></li>
-                </ul>
-            </div>
-        </div>
-        <div class="education-content">
-            <div class="content">
-                <div class="idea"><i class="fa fa-lightbulb-o"></i></div>
-                <h3>Casual Games</h3>
-                <h4><i>Self Project</i></h4>
-                <ul class="custom-bullet">
-                    <li>🌟  CreatedDeveloped several casual games for upskilling technical skills and learning
-                        game development
-                        using unity engine as game editor and C# as base scripting language..
-                    </li>
-                    <li class="Links"><a href="https://kruti-ag.itch.io/"><h3><span>LINK</span> <i class="fa fa-link"></i></h3></a></li>
-                </ul>
-            </div>
-        </div>
-
-    </section>
-    <!-- contact section design -->
-    <!-- <section class="contact" id="contact">
-        <h2 class="heading">Contact<span>Me!</span></h2>
-        <form action="#">
-            <div class="input-box">
-                <div class="input-field">
-                    <input type="text" placeholder="Full Name" required>
-                    <span class="focus"></span>
-                </div>
-                <div class="input-field">
-                    <input type="text" placeholder="Email Address" required>
-                    <span class="focus"></span>
-                </div>
-            </div>
-            <div class="input-box">
-                <div class="input-field">
-                    <input type="number" placeholder="Mobile Number" required>
-                    <span class="focus"></span>
-                </div>
-                <div class="input-field">
-                    <input type="text" placeholder="Email Subject" required>
-                    <span class="focus"></span>
-                </div>
-            </div>
-
-            <div class="textarea-field">
-                <textarea name="" id="" cols="30" rows="10" placeholder="Your Message" required></textarea>
-                <span class="focus"></span>
-            </div>
-            <div class="btn-box btns">
-                <button type="submit" class="btn">Submit</button>
-            </div>
-        </form>
-    </section> -->
-
-
-    <!-- footer design -->
-
-    <footer class="footer" id="footer">
-        <div class="footer-text">
-            <p> Connect: &nbsp; <i class="fa fa-envelope"></i> &nbsp;<span>agarwalkruti02@gmail.com</span> &nbsp;
-                <i class="fa fa-envelope"></i> &nbsp;<span>engg.kya@gmail.com</span>  &nbsp; &nbsp;<i class="fa fa-phone"></i> &nbsp;<span>+91 7668043680 </span></p>
-        </div>
-        <div class="footer-iconTop">
-            <a href="#"><i class="fa fa-arrow-up"></i></a>
-        </div>
-    </footer>
-
-
-    <script src="js/script.js"></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-
+</div>
+<div class="row" style="flex-wrap:wrap;margin-top:20px">
+<p class="notice" style="margin:0">Original cover illustrations. Open a project for its video, games or code.</p>
+<button type="button" class="extra" data-open="play" aria-haspopup="dialog"><canvas data-sprite="pad" aria-hidden="true" class="pixel"></canvas>Play a bonus mini-game</button></div><span class="sr" role="status" id="matches"></span>
+</section>
+<section class="wrap section journey" id="experience" aria-labelledby="journeyTitle">
+<span id="education" class="anchor-target" aria-hidden="true"></span>
+<div class="sectionTitle"><canvas data-sprite="case" aria-hidden="true" class="pixel"></canvas>
+<h2 id="journeyTitle">Experience &amp; Education</h2></div>
+<p class="journey-intro">A timeline of learning and building, from 2018 to 2026.</p>
+<div class="career-timeline">
+<article class="career-item timeline-item" data-reveal>
+<div class="career-date mono">Apr 2025 – Jun 2026</div>
+<span class="career-kind">EXPERIENCE</span>
+<h3>Software Engineer 2</h3>
+<h4>Sony India Software Centre (SISC) · Bengaluru</h4>
+<ul>
+<li>Integrated <strong>OpenXR</strong> into <strong>Unity applications</strong> for cross-platform compatibility across multiple <strong>XR devices and runtimes</strong>.</li>
+<li>Developed <strong>XR onboarding workflows</strong> for eye calibration, boundary setup, head tracking, hand gestures and virtual keyboard interaction.</li>
+<li>Integrated Google and third-party <strong>SDKs and APIs</strong> across <strong>5+ hardware devices</strong>; contributed to <strong>10+ production releases</strong>.</li>
+<li>Built <strong>reusable UI and interaction templates</strong>, shortening feature adaptation cycles from weeks to days.</li>
+<li>Investigated <strong>ALVR wireless streaming</strong> issues using AI-assisted log analysis, tracing latency, packet-transfer and network problems across <strong>Rust-based components</strong>.</li>
+<li>Optimized <strong>Unity XR applications</strong> for <strong>Android and standalone headsets</strong>, improving runtime stability and visual quality.</li>
+</ul>
+<p><strong>Recognition:</strong> <strong>Best Team of the Quarter</strong>.</p>
+</article>
+<article class="career-item timeline-item" data-reveal>
+<div class="career-date mono">Mar 2024 – Mar 2025</div>
+<span class="career-kind">EXPERIENCE</span>
+<h3>Software Developer</h3>
+<h4>Simple Viral Games (SVG) · Bengaluru</h4>
+<ul>
+<li>Developed <strong>JavaScript SDKs</strong> adopted across <strong>100+ web and mobile applications</strong>, standardizing API communication, authentication and session management.</li>
+<li>Designed <strong>Node.js and MongoDB REST services</strong> for authentication, real-time processing and application analytics.</li>
+<li>Built <strong>reusable backend utilities</strong> for state synchronization, token handling and cross-device sessions.</li>
+<li>Resolved <strong>23+ API/integration issues</strong> and performance bottlenecks across web and mobile environments.</li>
+<li>Led a <strong>2–4 engineer team</strong> through sprint execution, code reviews, feature delivery and debugging.</li>
+</ul>
+</article>
+<article class="career-item timeline-item" data-reveal>
+<div class="career-date mono">Jun 2022 – Jan 2024</div>
+<span class="career-kind">EXPERIENCE</span>
+<h3>Software Developer Engineer</h3>
+<h4>Imarticus Learning Pvt. Ltd. · Bengaluru</h4>
+<ul>
+<li>Developed <strong>interactive Unity applications</strong> and reusable <strong>C# gameplay components</strong>.</li>
+<li>Built <strong>PHP and JavaScript REST APIs</strong> with <strong>MySQL and MongoDB</strong> for dynamic application data and content delivery.</li>
+<li>Implemented <strong>SCORM-compliant LMS modules</strong>, secure authentication and document-upload workflows.</li>
+<li>Integrated <strong>AssetBundles</strong>, reducing application loading time by <strong>20%</strong>.</li>
+<li>Optimized API responses and database operations, resolved critical bugs and led <strong>Agile delivery as sprint owner</strong> for <strong>2–4 engineers</strong>.</li>
+</ul>
+</article>
+<article class="career-item timeline-item" data-reveal>
+<div class="career-date mono">2018 – 2022</div>
+<span class="career-kind">EDUCATION</span>
+<h3>B.Tech in Information Technology</h3>
+<h4>Amity University · Noida</h4>
+<ul>
+<li><strong>Silver Medalist</strong> — ranked <strong>2nd in the department</strong>.</li>
+<li><strong>Merit Scholarship</strong> recipient for <strong>three consecutive academic years</strong>.</li>
+</ul>
+</article>
+</div>
+</section>
+<section id="skills" class="wrap section columns" aria-labelledby="skillsTitle">
+<div>
+<div class="sectionTitle"><canvas aria-hidden="true" class="pixel" data-sprite="gem"></canvas>
+<h2 id="skillsTitle">Technical skills</h2></div>
+<p class="copy">See how each part of the stack fits into a project.</p></div>
+<div class="list">
+<details open>
+<summary data-num="01">Gameplay &amp; tools</summary>
+<p>Unity (2D/3D), C#, OpenXR, XR Interaction Toolkit, Unity Input System, gameplay mechanics, animation controllers, physics, scene management, AssetBundles, Git and Plastic SCM.<br>
+<button class="accentLink" type="button" data-open="1" aria-haspopup="dialog">See the player controller work <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24" width="24"><path d="M6.4,18L5,16.6L14.6,7H6V5H18V17H16V8.4L6.4,18Z"/></svg></button></p>
+</details>
+<details>
+<summary data-num="02">Services &amp; data</summary>
+<p>Node.js, PHP, Laravel, REST APIs, JavaScript SDKs, JWT, MySQL, MongoDB, authentication, session management and SCORM integration.<br>
+<button class="accentLink" type="button" data-open="2" aria-haspopup="dialog">See the 3D learning platform <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24" width="24"><path d="M6.4,18L5,16.6L14.6,7H6V5H18V17H16V8.4L6.4,18Z"/></svg></button></p>
+</details>
+<details>
+<summary data-num="03">Android &amp; web</summary>
+<p>React, TypeScript, JavaScript, HTML5, CSS3, Python, C++, OOP, data structures, design patterns, SOLID principles, AWS (EC2, S3, Lambda, CloudWatch and IAM), Postman and CI/CD.<br>
+<button class="accentLink" type="button" data-open="4" aria-haspopup="dialog">See the Android chat app <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24" width="24"><path d="M6.4,18L5,16.6L14.6,7H6V5H18V17H16V8.4L6.4,18Z"/></svg></button></p>
+</details></div>
+</section>
+<section class="wrap section footerCta" id="contact">
+<div>
+<h2>Let’s talk games.</h2>
+<p>Have a role or a project in mind?</p><p><a href="tel:+917668043680">+91 7668043680</a></p></div>
+<div class="action">
+<button type="button" class="btn primary" aria-haspopup="dialog" data-open="contact">Get in touch <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24" width="24"><path d="M6.4,18L5,16.6L14.6,7H6V5H18V17H16V8.4L6.4,18Z"/></svg></button><a class="btn" href="./Resume-Kruti%20Agarwal.pdf" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24" width="24"><path d="M8,18h8V16H8v2Zm0-4h8V12H8v2ZM6,22q-0.82,0-1.41-0.59T4,20V4Q4,3.17 4.59,2.59T6,2h8l6,6V20q0,0.82-0.59,1.41T18,22H6ZM13,9V4H6V20H18V9H13ZM6,4V9V4V9V20V4Z"/></svg> Résumé PDF</a></div>
+</section>
+</main>
+<footer>
+<div class="wrap row"><span>© Kruti Y Agarwal</span>
+<button type="button" aria-haspopup="dialog" class="flyLink" data-takeoff><canvas data-sprite="ship" aria-hidden="true" class="pixel"></canvas>Fly in 3D</button>
+<div class="links"><a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/kruti-y-agarwal-5427ba169/">LinkedIn ↗</a><a target="_blank" rel="noopener noreferrer" href="https://github.com/KrutiAg2402">GitHub ↗</a><a href="#home">Back to map ↑</a></div></div>
+</footer>
+<dialog id="panel" aria-labelledby="panelTitle">
+<div class="modal">
+<button type="button" class="square close" aria-label="Close dialog"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24" width="24"><path d="M6.4,19L5,17.6L10.6,12L5,6.4L6.4,5L12,10.6L17.6,5L19,6.4L13.4,12L19,17.6L17.6,19L12,13.4L6.4,19Z"/></svg></button>
+<div id="content"></div></div>
+</dialog>
+<dialog id="flight" aria-label="Skybound flight simulator" aria-describedby="flyHint">
+<canvas id="sky" role="img" aria-label="Floating islands, nine collectible stars and a steerable airship. Use arrow keys to fly, or select a destination."></canvas>
+<div class="avbar">
+<div class="avbrand"><canvas class="pixel" data-sprite="ship" aria-hidden="true"></canvas>
+<div><strong>Skybound</strong><small>Kruti’s portfolio</small></div></div>
+<div class="avrow">
+<button type="button" id="fx" aria-label="Sound effects" aria-pressed="false"></button>
+<button type="button" class="flightCV" id="avCV" aria-haspopup="dialog">Résumé</button>
+<button type="button" id="hold" aria-haspopup="dialog">Pause</button>
+<button type="button" id="leave" class="backBtn">Exit flight</button></div></div>
+<div class="course" role="status"><span id="coins">★ 0 / 9</span><span id="ports">0 / 3 islands</span></div>
+<button type="button" class="landing" data-air="0" aria-haspopup="dialog"><b aria-hidden="true">◆</b> Experience</button>
+<button type="button" class="landing" data-air="1" aria-haspopup="dialog"><b aria-hidden="true">◆</b> Education</button>
+<button type="button" class="landing" data-air="2" aria-haspopup="dialog"><b aria-hidden="true">◆</b> Projects</button>
+<div class="avfoot">
+<div id="flyHint"><b>Pick an island to fly there.</b>Tap anywhere or steer with WASD / arrow keys.</div>
+<div class="pilotTools">
+<button class="turn" id="ccw" type="button" aria-label="Rotate left" title="Rotate left">↶</button>
+<button class="turn" id="cw" type="button" aria-label="Rotate right" title="Rotate right">↷</button>
+<button type="button" id="zoomCam" aria-pressed="false">Zoom</button>
+<button type="button" id="skyTime" aria-pressed="false">Sunset</button>
+<button type="button" id="controls" aria-haspopup="dialog">Help</button></div></div>
+<div id="toastSky" hidden role="status"></div>
+</dialog>
+<dialog id="dock" aria-labelledby="dockName">
+<button type="button" class="close square" id="dismissDock" aria-label="Close and resume flight"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24" width="24"><path d="M6.4,19L5,17.6L10.6,12L5,6.4L6.4,5L12,10.6L17.6,5L19,6.4L13.4,12L19,17.6L17.6,19L12,13.4L6.4,19Z"/></svg></button>
+<div id="dockBody"></div>
+</dialog>
+<script defer src="./portfolio.js"></script>
+<script defer src="./flight.js"></script>
 </body>
-
 </html>

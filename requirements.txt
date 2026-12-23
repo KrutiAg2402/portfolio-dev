@@ -1,0 +1,6 @@
+# Skybound Flight — static website. There are NO packages to install.
+# Hosting: GitHub Pages or any static HTTPS host. No server-side runtime.
+# Client: current Chrome, Firefox, Edge or Safari with JavaScript, Canvas 2D,
+# native HTML dialogs, WebP images and modern CSS. Web Audio is optional.
+# No npm, pip, Unity installation, API keys, database or build step required.
+# Optional local preview: open index.html directly, or see README.md.
